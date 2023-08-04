@@ -1,6 +1,4 @@
-Welcome to the HyBench-2023 wiki!
-
-Here you can find instructions for benchmarking HTAP databases with the state-of-the-art architectures:
+Welcome to the HyBench wiki, it supports to benchmark the following state-of-the-art HTAP architectures:
 
 (A1) Primary Row Store with In-Memory Column Store.
 
@@ -9,3 +7,5 @@ Here you can find instructions for benchmarking HTAP databases with the state-of
 (A3) Primary Row Store with Distributed In-Memory Column Store.
 
 (A4) Primary Column Store with Delta Row Store.
+
+![Model](https://github.com/Rucchao/Rucchao.github.io/blob/master/architectures.png)
