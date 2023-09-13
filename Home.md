@@ -1,4 +1,4 @@
-Welcome to the HyBench wiki, it supports to benchmark the following state-of-the-art HTAP architectures:
+Welcome to the HyBench wiki, it supports benchmarking the state-of-the-art HTAP architectures as follows:
 
 (A1) Primary Row Store with In-Memory Column Store.
 
